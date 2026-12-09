@@ -1,0 +1,118 @@
+{
+ "results": {
+  "side375_det640_plain": {
+   "n": 300,
+   "no_face": 0,
+   "auto_correct": 298,
+   "auto_wrong": 0,
+   "review_correct": 1,
+   "review_wrong": 0,
+   "unknown": 1,
+   "imp_n": 1000,
+   "imp_no_face": 0,
+   "imp_auto": 0,
+   "imp_review": 42
+  },
+  "side375_det320_plain": {
+   "n": 300,
+   "no_face": 0,
+   "auto_correct": 296,
+   "auto_wrong": 0,
+   "review_correct": 3,
+   "review_wrong": 0,
+   "unknown": 1,
+   "imp_n": 1000,
+   "imp_no_face": 0,
+   "imp_auto": 0,
+   "imp_review": 38
+  },
+  "side200_det640_plain": {
+   "n": 300,
+   "no_face": 3,
+   "auto_correct": 295,
+   "auto_wrong": 0,
+   "review_correct": 1,
+   "review_wrong": 0,
+   "unknown": 4,
+   "imp_n": 1000,
+   "imp_no_face": 6,
+   "imp_auto": 0,
+   "imp_review": 39
+  },
+  "side200_det320_plain": {
+   "n": 300,
+   "no_face": 2,
+   "auto_correct": 296,
+   "auto_wrong": 0,
+   "review_correct": 1,
+   "review_wrong": 0,
+   "unknown": 3,
+   "imp_n": 1000,
+   "imp_no_face": 4,
+   "imp_auto": 0,
+   "imp_review": 34
+  },
+  "side375_det640_mask": {
+   "n": 300,
+   "no_face": 0,
+   "auto_correct": 207,
+   "auto_wrong": 0,
+   "review_correct": 82,
+   "review_wrong": 0,
+   "unknown": 11,
+   "imp_n": 1000,
+   "imp_no_face": 0,
+   "imp_auto": 0,
+   "imp_review": 16
+  },
+  "side375_det320_mask": {
+   "n": 300,
+   "no_face": 2,
+   "auto_correct": 205,
+   "auto_wrong": 0,
+   "review_correct": 82,
+   "review_wrong": 0,
+   "unknown": 13,
+   "imp_n": 1000,
+   "imp_no_face": 7,
+   "imp_auto": 0,
+   "imp_review": 15
+  },
+  "side200_det640_mask": {
+   "n": 300,
+   "no_face": 2,
+   "auto_correct": 201,
+   "auto_wrong": 0,
+   "review_correct": 86,
+   "review_wrong": 0,
+   "unknown": 13,
+   "imp_n": 1000,
+   "imp_no_face": 15,
+   "imp_auto": 0,
+   "imp_review": 10
+  },
+  "side200_det320_mask": {
+   "n": 300,
+   "no_face": 12,
+   "auto_correct": 194,
+   "auto_wrong": 0,
+   "review_correct": 85,
+   "review_wrong": 0,
+   "unknown": 21,
+   "imp_n": 1000,
+   "imp_no_face": 26,
+   "imp_auto": 0,
+   "imp_review": 8
+  }
+ },
+ "face_width_median": {
+  "375_640": 140.6,
+  "375_320": 141.5,
+  "200_640": 75.1,
+  "200_320": 76.8
+ },
+ "gallery": {
+  "640": 300,
+  "320": 300
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "images": 499,
+ "detectors": {
+  "SCRFD-10G (buffalo_l)": {
+   "plain": 1.0,
+   "mask": 1.0,
+   "seconds": 56
+  },
+  "SCRFD-0.5G (buffalo_s)": {
+   "plain": 0.9959919839679359,
+   "mask": 0.9919839679358717,
+   "seconds": 8
+  },
+  "RetinaFace ResNet-34": {
+   "plain": 1.0,
+   "mask": 0.9979959919839679,
+   "seconds": 129
+  },
+  "RetinaFace MobileNetV2": {
+   "plain": 1.0,
+   "mask": 1.0,
+   "seconds": 32
+  },
+  "RetinaFace MobileNet-0.25": {
+   "plain": 0.9979959919839679,
+   "mask": 0.9959919839679359,
+   "seconds": 10
+  }
+ }
+}
