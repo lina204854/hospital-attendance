@@ -79,12 +79,17 @@ python -m eval.lfw_experiments --lfw /путь/к/lfw --pairs pairs.txt --models
 python -m eval.speed --models models --lfw /путь/к/lfw
 python -m eval.speed_series --models models --lfw /путь/к/lfw       # серия замеров ответа: вход детектора 640 и 320
 python -m eval.frame_accuracy --models models --lfw /путь/к/lfw     # точность в кадре 640 x 480, лицо ближе и дальше
+python -m eval.impostors_full --models models --lfw /путь/к/lfw     # все посторонние LFW: ложные допуски и верхняя граница
+python -m eval.speed_server --lfw /путь/к/lfw                       # ответ сервера с приемом кадров и записью отметки
 python -m eval.detect_masks --models models --lfw /путь/к/lfw      # ключ --det-size 320 для основной настройки
 python -m eval.liveness_eval --parquet valid-00000-of-00009.parquet --models models   # тоже --det-size 320
 ```
 
 Основной вход детектора – 320 x 320 точек (`FACE_DET_SIZE=320`), запасной – 640 x 640. Камеру ставят так, чтобы лицо
 в кадре 640 x 480 было шириной около 140 точек: для такого размера проверена точность.
+
+В `eval/results/impostors_full.json` записаны 2 автоматические отметки на 4 069 посторонних. Одна из них – Wang_Nan и Nan_Wang:
+в перечне ошибок набора LFW (раздел Errata на сайте набора) это один человек под двумя именами. Без него – 1 из 4 068.
 
 ## Лицензии
 

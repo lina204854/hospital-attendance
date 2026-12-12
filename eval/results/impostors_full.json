@@ -1,0 +1,328 @@
+{
+ "gallery": 300,
+ "thresholds": [
+  0.4,
+  0.25,
+  0.05
+ ],
+ "results": {
+  "crop_plain": {
+   "first1000": {
+    "n": 1000,
+    "no_face": 0,
+    "auto": 0,
+    "auto_share": 0.0,
+    "auto_upper95": 0.0029912495450952954,
+    "review": 37,
+    "score_max": 0.3758
+   },
+   "new": {
+    "n": 3069,
+    "no_face": 0,
+    "auto": 2,
+    "auto_share": 0.0006516780710329097,
+    "auto_upper95": 0.0020499800724786384,
+    "review": 111,
+    "score_max": 0.7425
+   },
+   "all": {
+    "n": 4069,
+    "no_face": 0,
+    "auto": 2,
+    "auto_share": 0.0004915212582944212,
+    "auto_upper95": 0.001546441655265787,
+    "review": 148,
+    "score_max": 0.7425
+   }
+  },
+  "crop_mask": {
+   "first1000": {
+    "n": 1000,
+    "no_face": 0,
+    "auto": 0,
+    "auto_share": 0.0,
+    "auto_upper95": 0.0029912495450952954,
+    "review": 13,
+    "score_max": 0.2809
+   },
+   "new": {
+    "n": 3069,
+    "no_face": 2,
+    "auto": 2,
+    "auto_share": 0.0006516780710329097,
+    "auto_upper95": 0.0020499800724786384,
+    "review": 62,
+    "score_max": 0.5811
+   },
+   "all": {
+    "n": 4069,
+    "no_face": 2,
+    "auto": 2,
+    "auto_share": 0.0004915212582944212,
+    "auto_upper95": 0.001546441655265787,
+    "review": 75,
+    "score_max": 0.5811
+   }
+  },
+  "frame_plain": {
+   "first1000": {
+    "n": 1000,
+    "no_face": 0,
+    "auto": 0,
+    "auto_share": 0.0,
+    "auto_upper95": 0.0029912495450952954,
+    "review": 38,
+    "score_max": 0.3784
+   },
+   "new": {
+    "n": 3069,
+    "no_face": 0,
+    "auto": 2,
+    "auto_share": 0.0006516780710329097,
+    "auto_upper95": 0.0020499800724786384,
+    "review": 99,
+    "score_max": 0.7379
+   },
+   "all": {
+    "n": 4069,
+    "no_face": 0,
+    "auto": 2,
+    "auto_share": 0.0004915212582944212,
+    "auto_upper95": 0.001546441655265787,
+    "review": 137,
+    "score_max": 0.7379
+   }
+  },
+  "frame_mask": {
+   "first1000": {
+    "n": 1000,
+    "no_face": 7,
+    "auto": 0,
+    "auto_share": 0.0,
+    "auto_upper95": 0.0029912495450952954,
+    "review": 15,
+    "score_max": 0.2823
+   },
+   "new": {
+    "n": 3069,
+    "no_face": 27,
+    "auto": 2,
+    "auto_share": 0.0006516780710329097,
+    "auto_upper95": 0.0020499800724786384,
+    "review": 58,
+    "score_max": 0.5808
+   },
+   "all": {
+    "n": 4069,
+    "no_face": 34,
+    "auto": 2,
+    "auto_share": 0.0004915212582944212,
+    "auto_upper95": 0.001546441655265787,
+    "review": 73,
+    "score_max": 0.5808
+   }
+  }
+ },
+ "top": {
+  "crop_plain": [
+   [
+    "Shavon_Earp",
+    "Diana_Taurasi",
+    0.7425,
+    "ACCEPT"
+   ],
+   [
+    "Wang_Nan",
+    "Nan_Wang",
+    0.6102,
+    "ACCEPT"
+   ],
+   [
+    "Park_Jung_Sung",
+    "Lee_Jun",
+    0.3887,
+    "REVIEW"
+   ],
+   [
+    "Spike_Jonze",
+    "Owen_Wilson",
+    0.3758,
+    "REVIEW"
+   ],
+   [
+    "Mariano_Zabaleta",
+    "Filippo_Inzaghi",
+    0.3588,
+    "REVIEW"
+   ],
+   [
+    "Melissa_Stark",
+    "Natalie_Maines",
+    0.3521,
+    "REVIEW"
+   ],
+   [
+    "Natasha_Henstridge",
+    "Lana_Clarkson",
+    0.3517,
+    "REVIEW"
+   ],
+   [
+    "Steve_Allan",
+    "Justin_Leonard",
+    0.3342,
+    "REVIEW"
+   ]
+  ],
+  "crop_mask": [
+   [
+    "Shavon_Earp",
+    "Diana_Taurasi",
+    0.5811,
+    "ACCEPT"
+   ],
+   [
+    "Wang_Nan",
+    "Nan_Wang",
+    0.4344,
+    "ACCEPT"
+   ],
+   [
+    "Stella_McCartney",
+    "Jodie_Foster",
+    0.3329,
+    "REVIEW"
+   ],
+   [
+    "Danny_Ainge",
+    "Norm_Coleman",
+    0.3269,
+    "REVIEW"
+   ],
+   [
+    "Patricia_Russo",
+    "Gloria_Allred",
+    0.3267,
+    "REVIEW"
+   ],
+   [
+    "Des_Brown",
+    "Gerry_Adams",
+    0.3212,
+    "REVIEW"
+   ],
+   [
+    "John_Coomber",
+    "Wolfgang_Schuessel",
+    0.3173,
+    "REVIEW"
+   ],
+   [
+    "Juan_Carlos",
+    "Silvio_Berlusconi",
+    0.3051,
+    "REVIEW"
+   ]
+  ],
+  "frame_plain": [
+   [
+    "Shavon_Earp",
+    "Diana_Taurasi",
+    0.7379,
+    "ACCEPT"
+   ],
+   [
+    "Wang_Nan",
+    "Nan_Wang",
+    0.599,
+    "ACCEPT"
+   ],
+   [
+    "Park_Jung_Sung",
+    "Lee_Jun",
+    0.3855,
+    "REVIEW"
+   ],
+   [
+    "Spike_Jonze",
+    "Owen_Wilson",
+    0.3784,
+    "REVIEW"
+   ],
+   [
+    "Melissa_Stark",
+    "Natalie_Maines",
+    0.3655,
+    "REVIEW"
+   ],
+   [
+    "Natasha_Henstridge",
+    "Lana_Clarkson",
+    0.3361,
+    "REVIEW"
+   ],
+   [
+    "Mariano_Zabaleta",
+    "Filippo_Inzaghi",
+    0.3346,
+    "REVIEW"
+   ],
+   [
+    "Grady_Little",
+    "Alec_Baldwin",
+    0.325,
+    "REVIEW"
+   ]
+  ],
+  "frame_mask": [
+   [
+    "Shavon_Earp",
+    "Diana_Taurasi",
+    0.5808,
+    "ACCEPT"
+   ],
+   [
+    "Wang_Nan",
+    "Nan_Wang",
+    0.4291,
+    "ACCEPT"
+   ],
+   [
+    "Danny_Ainge",
+    "Norm_Coleman",
+    0.3434,
+    "REVIEW"
+   ],
+   [
+    "Patricia_Russo",
+    "Gloria_Allred",
+    0.3431,
+    "REVIEW"
+   ],
+   [
+    "Stella_McCartney",
+    "Jodie_Foster",
+    0.3175,
+    "REVIEW"
+   ],
+   [
+    "Des_Brown",
+    "Gerry_Adams",
+    0.3161,
+    "REVIEW"
+   ],
+   [
+    "John_Coomber",
+    "Wolfgang_Schuessel",
+    0.3081,
+    "REVIEW"
+   ],
+   [
+    "Paula_Abdul",
+    "Erika_Harold",
+    0.2995,
+    "REVIEW"
+   ]
+  ]
+ }
+}
